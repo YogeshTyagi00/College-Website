@@ -22,7 +22,7 @@ export default function AdminPage() {
     if (!text.trim()) return toast.error("Paste some text first");
 
     const role = user?.role;
-    if (role !== "admin" && role !== "superadmin") {
+    if (role !== "admin" && role !== "superAdmin") {
       return toast.error("Access denied: Admin privileges required");
     }
     setLoading(true);
